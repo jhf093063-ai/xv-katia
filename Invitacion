@@ -1,0 +1,151 @@
+export default function InvitacionXV() {
+  const whatsappLink =
+    "https://wa.me/5218683038945?text=Hola,%20confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Katia%20Yamileth";
+
+  return (
+    <div className="min-h-screen overflow-hidden bg-gradient-to-b from-pink-100 via-rose-50 to-pink-200 relative font-serif">
+      <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top,_#f9a8d4,_transparent_40%)]"></div>
+
+      <div className="relative z-10 flex flex-col items-center justify-center px-4 py-10">
+        <div className="max-w-xl w-full bg-white/80 backdrop-blur-xl rounded-[40px] shadow-2xl border border-pink-200 overflow-hidden">
+          <div className="relative h-56 bg-gradient-to-r from-pink-300 via-rose-200 to-pink-300 flex items-center justify-center">
+            <div className="absolute inset-0 bg-black/10"></div>
+
+            <div className="relative text-center text-white px-6">
+              <h2 className="text-5xl md:text-6xl font-semibold drop-shadow-lg animate-pulse">
+                Mis XV Años
+              </h2>
+              <p className="mt-4 text-lg italic">
+                Una noche mágica para celebrar
+              </p>
+            </div>
+          </div>
+
+          <div className="p-8 text-center">
+            <p className="italic text-gray-700 text-sm leading-relaxed mb-6">
+              “Porque de donde me vendrá mi socorro, Jehová es el dueño de mi ayuda.”
+            </p>
+
+            <h1 className="text-5xl md:text-6xl text-pink-700 leading-tight">
+              Katia Yamileth
+            </h1>
+
+            <p className="text-3xl text-rose-500 mt-2 mb-8">
+              Hernández Rodríguez
+            </p>
+
+            <div className="bg-gradient-to-r from-pink-100 to-rose-100 rounded-3xl p-6 shadow-inner border border-pink-200 mb-8">
+              <p className="text-xl uppercase tracking-[4px] text-pink-700">
+                Viernes
+              </p>
+
+              <div className="flex items-center justify-center gap-4 my-4">
+                <div className="h-[1px] w-16 bg-pink-400"></div>
+                <p className="text-7xl font-bold text-rose-500">19</p>
+                <div className="h-[1px] w-16 bg-pink-400"></div>
+              </div>
+
+              <p className="text-3xl text-pink-700">Septiembre 2026</p>
+            </div>
+
+            <div className="grid gap-6 mb-8">
+              <div className="bg-white rounded-3xl p-5 shadow-lg border border-pink-100 hover:scale-[1.02] transition-all duration-300">
+                <div className="text-4xl mb-2">⛪</div>
+                <h3 className="text-3xl text-pink-600 mb-2">Misa</h3>
+                <p className="text-gray-700">5:00 p.m. a 6:00 p.m.</p>
+                <p className="mt-3 font-semibold text-gray-800">
+                  Parroquia de San Antonio de Padua
+                </p>
+                <p className="text-gray-600 mt-1">
+                  Calle Marte R Gomez #92
+                </p>
+                <p className="text-gray-600">Colonia Treviño Zapata</p>
+              </div>
+
+              <div className="bg-white rounded-3xl p-5 shadow-lg border border-pink-100 hover:scale-[1.02] transition-all duration-300">
+                <div className="text-4xl mb-2">🎉</div>
+                <h3 className="text-3xl text-pink-600 mb-2">Fiesta</h3>
+                <p className="text-gray-700">7:00 p.m. a 12:00 a.m.</p>
+                <p className="mt-3 font-semibold text-gray-800">
+                  Recepción Salón Cristales
+                </p>
+                <p className="text-gray-600 mt-1">
+                  Calle Plan de Ayutla y Marina Nacional
+                </p>
+                <p className="text-gray-600">Col. Euzkadi</p>
+              </div>
+            </div>
+
+            <div className="bg-pink-50 border border-pink-200 rounded-3xl p-6 mb-8 shadow-md">
+              <h3 className="text-2xl text-pink-700 mb-4">
+                Confirma tu asistencia
+              </h3>
+
+              <a
+                href={whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-gradient-to-r from-pink-600 to-rose-500 hover:scale-105 transition-all duration-300 text-white font-semibold text-lg px-8 py-4 rounded-full shadow-xl"
+              >
+                Confirmar por WhatsApp
+              </a>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden shadow-xl border border-pink-100 mb-8">
+              <iframe
+                title="Mapa"
+                src="https://www.google.com/maps?q=Parroquia+de+San+Antonio+de+Padua+Matamoros&output=embed"
+                className="w-full h-64 border-0"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <div className="mb-8">
+              <h3 className="text-2xl text-pink-700 mb-4">
+                Cuenta regresiva
+              </h3>
+
+              <div className="grid grid-cols-4 gap-3 text-center">
+                <div className="bg-white rounded-2xl p-4 shadow-md border border-pink-100">
+                  <p className="text-3xl font-bold text-rose-500">120</p>
+                  <p className="text-sm text-gray-600">Días</p>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 shadow-md border border-pink-100">
+                  <p className="text-3xl font-bold text-rose-500">08</p>
+                  <p className="text-sm text-gray-600">Horas</p>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 shadow-md border border-pink-100">
+                  <p className="text-3xl font-bold text-rose-500">35</p>
+                  <p className="text-sm text-gray-600">Min</p>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 shadow-md border border-pink-100">
+                  <p className="text-3xl font-bold text-rose-500">10</p>
+                  <p className="text-sm text-gray-600">Seg</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="absolute top-10 left-10 text-4xl animate-bounce opacity-40">
+              🦋
+            </div>
+
+            <div className="absolute bottom-20 right-10 text-5xl animate-pulse opacity-30">
+              ✨
+            </div>
+
+            <div className="absolute top-1/2 left-0 text-3xl opacity-30 animate-ping">
+              🌹
+            </div>
+
+            <p className="text-gray-600 italic text-lg leading-relaxed">
+              Tu presencia hará de este día un recuerdo inolvidable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
